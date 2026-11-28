@@ -2,9 +2,7 @@
 var merge = require('webpack-merge')
 var prodEnv = require('./prod.env')
 
+// Same settings as prod.env.js (and the same environment variable overrides)
 module.exports = merge(prodEnv, {
-  NODE_ENV: '"development"',
-  ROOT_API: '"http://172.20.10.4:4000/api"',
-  BASE_URL: '"http://localhost:8080"',
-  WEB_SOCKET: '"ws://172.20.10.4:4000/socket"'
+  NODE_ENV: '"development"'
 })
