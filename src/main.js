@@ -30,7 +30,7 @@ import * as VueGoogleMaps from 'vue2-google-maps'
 
 Vue.use(VueGoogleMaps, {
   load: {
-    key: 'AIzaSyCkn0Qv3N0spHuxAOH2cyZHVpqHajLrWp0',
+    key: process.env.GOOGLE_MAPS_API_KEY,
     libraries: 'places'
   }
 })
